@@ -1,8 +1,7 @@
 ![BlackSand](http://fullphat.net/docs/blacksand/blacksand_main.png)
 
 # BlackSand
-BlackSand monitors processes on the local computer and notifies when they start and stop.
-
+BlackSand monitors selected processes on the local computer and notifies you when they start and stop.
 ![Started](http://fullphat.net/docs/blacksand/blacksand-started2.png)
 ![Ended](http://fullphat.net/docs/blacksand/blacksand-ended.png)
 
@@ -10,7 +9,7 @@ BlackSand monitors processes on the local computer and notifies when they start 
 Launch BlackSand from an administrative Command Prompt.  You can run it from a standard Command Prompt, however it will not be able to query information for processes not launched by the current user.
 
 # Configuration
-BlackSand uses a local configuration filed called `config.rc`.  This is expected to be in the current working directory.
+BlackSand uses a local configuration filed called `config.rc`.  This is expected to be in the current working directory.  This file is loaded when BlackSand starts and rules are extracted from it.  You can update the file at any time, but you must stop (use `CTRL`+`C`) and restart BlackSand for the changes to take effect.
 
 ## Modes
 BlackSand can work in two modes: _exclusive_ and _inclusive_.
