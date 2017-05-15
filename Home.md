@@ -12,11 +12,23 @@ BlackSand uses a local configuration filed called `config.rc`.  This is expected
 ## Modes
 BlackSand can work in two modes: _exclusive_ and _inclusive_.
 
-**Exclusive mode** will notify for all process launches and exits excluding any listed in the `[exclude]` section of the configuration file.
+**Exclusive mode** will notify for all process launches and exits _with the exception of_ any listed in the `[exclude]` section of the configuration file.
 
-**Inclusive mode** will notify for all process launches and exits only if the process is included in the `[include]` section of the configuration file.
+**Inclusive mode** will notify for all process launches and exits _only_ if the process is included in the `[include]` section of the configuration file.
 
 
+## Example configuration file
+The following doesn't define the mode to run in so BlackSand will assume it's exclusive (that is, notify for all processes, except those explicitly excluded).  The configuration file includes two excluded processes: `Dropbox` and `Regedit`.   Note that the entries in the `[include]` section are ignored as BlackSand will be running in exclusive mode:
+
+    [general]
+
+    [include]
+    dropbox.exe=started
+    calc.exe=started,stopped
+
+    [exclude]
+    dropbox.exe=started,stopped
+    regedit.exe=started,stopped
 
 
 .
