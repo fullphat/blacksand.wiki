@@ -1,4 +1,4 @@
-![BlackSand](http://fullphat.net/docs/blacksand/blacksand.png)
+![BlackSand](http://fullphat.net/docs/blacksand/blacksand_main.png)
 
 # BlackSand
 BlackSand monitors processes on the local computer and notifies when they start and stop.
