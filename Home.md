@@ -9,6 +9,9 @@ BlackSand monitors selected processes on the local computer and notifies you whe
 # Running
 Launch BlackSand from an administrative Command Prompt.  You can run it from a standard Command Prompt, however it will not be able to query information for processes not launched by the current user.
 
+![Launch](http://fullphat.net/docs/blacksand/blacksand-launch.PNG)
+
+
 # Configuration
 BlackSand uses a local configuration filed called `config.rc`.  This is expected to be in the current working directory.  This file is loaded when BlackSand starts and rules are extracted from it.  You can update the file at any time, but you must stop (use `CTRL`+`C`) and restart BlackSand for the changes to take effect.
 
