@@ -1,7 +1,8 @@
 ![BlackSand](http://fullphat.net/docs/blacksand/blacksand_main.png)
 
 # BlackSand
-BlackSand monitors selected processes on the local computer and notifies you when they start and stop.
+BlackSand monitors selected processes on the local computer and notifies you when they start and stop.  
+
 ![Started](http://fullphat.net/docs/blacksand/blacksand-started2.png)
 ![Ended](http://fullphat.net/docs/blacksand/blacksand-ended.png)
 
