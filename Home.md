@@ -3,6 +3,9 @@
 # BlackSand
 BlackSand monitors processes on the local computer and notifies when they start and stop.
 
+![Started](http://fullphat.net/docs/blacksand/blacksand-started.png)
+![Ended](http://fullphat.net/docs/blacksand/blacksand-ended.png)
+
 # Running
 Launch BlackSand from an administrative Command Prompt.  You can run it from a standard Command Prompt, however it will not be able to query information for processes not launched by the current user.
 
