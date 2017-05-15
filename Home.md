@@ -21,7 +21,7 @@ BlackSand can work in two modes: _exclusive_ and _inclusive_.
 
 
 ## Example configuration file
-The following doesn't define the mode to run in so BlackSand will assume it's exclusive (that is, notify for all processes, except those explicitly excluded).  The configuration file includes two excluded processes: `Dropbox` and `Regedit`:
+The following doesn't define the mode to run in, so BlackSand will assume it's _exclusive_ (that is, notify for all processes, except those explicitly excluded).  The configuration file includes two excluded processes: `Dropbox` and `Regedit`:
 
 > _Note that the entries in the `[include]` section are ignored as BlackSand will be running in exclusive mode._
 
